@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/marktoda-astrotask-badge.png)](https://mseep.ai/app/marktoda-astrotask)
+
 # Astrotask
 
 ![Astrotask Logo](./assets/logo.png)
